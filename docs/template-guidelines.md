@@ -1,0 +1,1 @@
+# docs/template-guidelines.md

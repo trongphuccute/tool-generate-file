@@ -1,0 +1,1 @@
+# docs/legal-assumptions.md
