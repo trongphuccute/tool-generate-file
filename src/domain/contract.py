@@ -7,5 +7,5 @@ class Contract:
     sign_date: date
     total_value: float
     currency: str
-
+    
     

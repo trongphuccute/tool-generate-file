@@ -46,3 +46,6 @@ verifier = Verifier([
 result = verifier.verify(ctx)
 print(explain(result))
 
+def main():
+    ...
+    # chỉ print, không return domain

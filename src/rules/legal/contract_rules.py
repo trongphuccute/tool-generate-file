@@ -10,5 +10,5 @@ class ContractValueMatchRule(BaseRule):
         if ctx.contract.total_value != ctx.project.budget:
             raise RuleViolation(
                 self.code,
-                "Contract value does not match project budget"
+                "Contract total value does not match project budget"
             )
